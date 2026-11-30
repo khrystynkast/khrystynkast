@@ -43,10 +43,10 @@
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=khrystynkast&show_icons=true&theme=gruvbox&hide_border=true&bg_color=00000000&title_color=8B5A2B&icon_color=8B5A2B&text_color=2E2924" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khrystynkast&layout=compact&theme=gruvbox&hide_border=true&bg_color=00000000&title_color=8B5A2B&text_color=2E2924" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=khrystynkast&amp;show_icons=true&amp;theme=gruvbox&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=8B5A2B&amp;icon_color=8B5A2B&amp;text_color=2E2924" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khrystynkast&amp;layout=compact&amp;theme=gruvbox&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=8B5A2B&amp;text_color=2E2924" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=khrystynkast&theme=gruvbox&hide_border=true&background=00000000&ring=8B5A2B&fire=8B5A2B&currStreakLabel=8B5A2B" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=khrystynkast&amp;theme=gruvbox&amp;hide_border=true&amp;background=00000000&amp;ring=8B5A2B&amp;fire=8B5A2B&amp;currStreakLabel=8B5A2B" />
 
 </div>
 
