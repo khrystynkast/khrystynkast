@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:8B5A2B,100:E9C9A2&height=200&section=header&text=Hi,%20I'm%20Khrystyna%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20.NET%20%26%20Python%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:8B5A2B,100:E9C9A2&height=200&section=header&text=Hey,%20Khrystyna%20Here%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20.NET%2C%20Python%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8B5A2B&center=true&vCenter=true&width=600&lines=Building+scalable+backend+%26+full-stack+apps;.NET+%2B+Python+%2B+AI%2FLLMs;Currently+studying+Artificial+Intelligence;Always+learning+something+new+%F0%9F%8C%B1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8B5A2B&center=true&vCenter=true&width=600&lines=Building+scalable+backend+and+full-stack+apps;.NET+%2B+Python+%2B+AI%2FLLMs;Currently+studying+Artificial+Intelligence;Always+learning+something+new+%F0%9F%8C%B1)](https://git.io/typing-svg)
 
 </div>
 
